@@ -1,0 +1,11 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">SakuraRecycler</string>
+
+    <!-- Texto para accesibilidad de los iconos -->
+    <string name="icon_desc">Icono decorativo de carta</string>
+
+    <!-- Otros textos que quieras reutilizar -->
+    <string name="header_title">Sakura Card Captor</string>
+    <string name="footer_title">Fin del listado</string>
+</resources>
