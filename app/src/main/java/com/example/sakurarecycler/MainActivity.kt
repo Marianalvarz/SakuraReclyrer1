@@ -129,14 +129,6 @@ class MainActivity : AppCompatActivity() {
 
         )
 
-        val sakura14 = Sakura(
-            14,
-            "Tiempo",
-            descripcion = "Cuando se activa, proporciona el control sobre el tiempo.",
-            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/1/15/Tiempo.jpg/revision/latest?cb=20181225230611&path-prefix=es"
-
-        )
-
         val sakura15 = Sakura(
             15,
             "Poder",
@@ -153,13 +145,6 @@ class MainActivity : AppCompatActivity() {
 
         )
 
-        val sakura17 = Sakura(
-            17,
-            "Tormenta",
-            descripcion = "Cuando se activa, provoca huracanes y tormentas.",
-            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/3/3a/Tormenta.jpg/revision/latest?cb=20181225230612&path-prefix=es"
-
-        )
 
         val sakura18 = Sakura(
             18,
@@ -249,13 +234,6 @@ class MainActivity : AppCompatActivity() {
 
         )
 
-        val sakura29 = Sakura(
-            29,
-            "Regreso",
-            descripcion = "Cuando se activa, permite al usuario viajar al pasado.",
-            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/4/42/Regreso.jpg/revision/latest?cb=20181225225701&path-prefix=es"
-
-        )
 
         val sakura30 = Sakura(
             30,
@@ -273,13 +251,125 @@ class MainActivity : AppCompatActivity() {
 
         )
 
-        val sakura32 = Sakura(
-            32,
-            "Carrera",
-            descripcion = "Cuando se activa, proporciona un aumento de velocidad. ",
-            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/6/68/Carrera.jpg/revision/latest?cb=20181225222823&path-prefix=es"
+        val sakura33 = Sakura(
+            33,
+            "Grande",
+            descripcion = "Cuando se activa, sirve para agrandar las cosas.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/5/57/Grande.jpg/revision/latest?cb=20181225223917&path-prefix=es"
 
         )
+
+        val sakura34 = Sakura(
+            34,
+            "Creación",
+            descripcion = "Cuando se activa, vuelve realidad lo que se escribe sobre ella.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/a/ae/Creaci%C3%B3n.jpg/revision/latest?cb=20181225222824&path-prefix=es"
+
+        )
+
+        val sakura35 = Sakura(
+            35,
+            "Creación",
+            descripcion = "Cuando se activa, puede cambiar las cosas.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/4/44/Cambio.jpg/revision/latest?cb=20181225221139&path-prefix=es"
+
+        )
+
+        val sakura36 = Sakura(
+            36,
+            "Fuego",
+            descripcion = "Simboliza la creatividad, la creación, la fuerza de voluntad y el amor.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/3/30/Fuego.jpg/revision/latest?cb=20181225223915&path-prefix=es"
+
+        )
+
+        val sakura37 = Sakura(
+            37,
+            "Flecha",
+            descripcion = "Cuando se activa, lanza una flecha que se divide en varias más.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/0/00/Flecha.jpg/revision/latest?cb=20181225222827&path-prefix=es"
+
+        )
+
+        val sakura38 = Sakura(
+            38,
+            "Burbujas",
+            descripcion = "Cuando se activa, su poder consiste en hacer burbujas.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/5/5f/Burbujas.jpg/revision/latest?cb=20181225221139&path-prefix=es"
+
+        )
+        val sakura39 = Sakura(
+            39,
+            "Ola",
+            descripcion = "Cuando se activa, crea grandes olas de marea.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/5/51/Ola.jpg/revision/latest?cb=20181225225658&path-prefix=es"
+
+        )
+        val sakura40 = Sakura(
+            40,
+            "Equilibrio",
+            descripcion = "Cuando se activa, puede decir si una persona está mintiendo o no.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/5/57/Equilibrio.jpg/revision/latest?cb=20181225222825&path-prefix=es"
+
+        )
+        val sakura41 = Sakura(
+            41,
+            "Atravesar",
+            descripcion = "Cuando se activa, sirve para traspasar objetos sólidos.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/d/d2/Atravesar.jpg/revision/latest?cb=20181225221137&path-prefix=es"
+
+        )
+        val sakura42 = Sakura(
+            42,
+            "Nieve",
+            descripcion = "Cuando se activa, sirve para crear nieve.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/6/63/Nieve.jpg/revision/latest?cb=20181225225657&path-prefix=es"
+
+        )
+        val sakura43 = Sakura(
+            43,
+            "Voz",
+            descripcion = "Simboliza la creatividad, la creación, la fuerza de voluntad y el amor.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/f/f8/Voz.jpg/revision/latest?cb=20181225230627&path-prefix=es"
+
+        )
+        val sakura44 = Sakura(
+            44,
+            "Candado",
+            descripcion = "Cuando se activa, es una versión más débil del Escudo, capaz de bloquear habitaciones y objetos, que no pueden abrirse por medios convencionales y corrientes.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/a/ab/Candado.jpg/revision/latest?cb=20181225221140&path-prefix=es"
+
+        )
+        val sakura45 = Sakura(
+            45,
+            "Nube",
+            descripcion = "Cuando se activa, crea gran cantidad de nubes..",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/6/66/Nube.jpg/revision/latest?cb=20181225225658&path-prefix=es"
+
+        )
+        val sakura48 = Sakura(
+            48,
+            "Oscuridad",
+            descripcion = "Cuando se activa, crea una oscuridad total.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/e/e7/Oscuridad.jpg/revision/latest?cb=20181225225659&path-prefix=es"
+
+        )
+        val sakura49 = Sakura(
+            49,
+            "Luz",
+            descripcion = "Cuando se activa, crea gran cantidad de luz.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/9/97/Luz.jpg/revision/latest?cb=20181225223919&path-prefix=es"
+
+        )
+        val sakura51 = Sakura(
+            51,
+            "Tierra",
+            descripcion = "Cuando se activa, puede controlar la tierra.",
+            image = "https://static.wikia.nocookie.net/sakuracardcaptors/images/b/b6/Tierra.jpg/revision/latest?cb=20181225230612&path-prefix=es"
+
+        )
+
+
 
         sakuras.add(sakura1)
         sakuras.add(sakura2)
@@ -294,10 +384,8 @@ class MainActivity : AppCompatActivity() {
         sakuras.add(sakura11)
         sakuras.add(sakura12)
         sakuras.add(sakura13)
-        sakuras.add(sakura14)
         sakuras.add(sakura15)
         sakuras.add(sakura16)
-        sakuras.add(sakura17)
         sakuras.add(sakura18)
         sakuras.add(sakura19)
         sakuras.add(sakura20)
@@ -309,10 +397,24 @@ class MainActivity : AppCompatActivity() {
         sakuras.add(sakura26)
         sakuras.add(sakura27)
         sakuras.add(sakura28)
-        sakuras.add(sakura29)
         sakuras.add(sakura30)
         sakuras.add(sakura31)
-        sakuras.add(sakura32)
+        sakuras.add(sakura33)
+        sakuras.add(sakura34)
+        sakuras.add(sakura35)
+        sakuras.add(sakura36)
+        sakuras.add(sakura37)
+        sakuras.add(sakura38)
+        sakuras.add(sakura39)
+        sakuras.add(sakura40)
+        sakuras.add(sakura41)
+        sakuras.add(sakura42)
+        sakuras.add(sakura43)
+        sakuras.add(sakura44)
+        sakuras.add(sakura45)
+        sakuras.add(sakura48)
+        sakuras.add(sakura49)
+        sakuras.add(sakura51)
 
         return sakuras
     }

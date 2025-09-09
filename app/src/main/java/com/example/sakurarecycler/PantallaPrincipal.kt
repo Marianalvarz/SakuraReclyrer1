@@ -18,5 +18,10 @@ class PantallaPrincipal : AppCompatActivity() {
             val intent = Intent(this, MainActivity::class.java)
             startActivity(intent)
         }
+
+        btnSyaoran.setOnClickListener {
+            val intent = Intent(this, PantallaSyaoran::class.java)
+            startActivity(intent)
+        }
     }
 }

@@ -27,6 +27,8 @@
         <!-- Pantalla de cartas Sakura -->
         <activity android:name=".MainActivity" />
 
+        <!-- Pantalla de cartas Sakura -->
+        <activity android:name=".PantallaSyaoran" />
 
     </application>
 </manifest>
