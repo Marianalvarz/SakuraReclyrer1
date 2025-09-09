@@ -1,55 +1,72 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:gravity="center"
-    android:background="#FFFFFF"
-    android:padding="16dp">
+    android:layout_height="match_parent">
 
-
-    <!-- Iconos Sakura -->
+    <!-- Imagen de fondo -->
     <ImageView
-        android:id="@+id/logoSakura"
-        android:layout_width="380dp"
-        android:layout_height="198dp"
-        android:layout_marginBottom="20dp"
-        android:contentDescription="Logo Sakura"
-        android:src="@drawable/icono" />
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fondo_sakura"
+        android:contentDescription="Fondo Sakura" />
 
+    <!-- Capa blanca transparente encima -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80FFFFFF" /> <!-- 80 = 50% transparencia -->
+
+    <!-- Contenido de tu pantalla -->
     <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
         android:gravity="center"
-        android:layout_marginBottom="40dp">
+        android:padding="16dp">
 
+        <!-- Logo -->
         <ImageView
-            android:id="@+id/iconKey"
-            android:layout_width="1500dp"
+            android:id="@+id/logoSakura"
+            android:layout_width="380dp"
+            android:layout_height="198dp"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/icono"
+            android:contentDescription="Logo Sakura" />
+
+        <!-- Icono Llave -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="40dp">
+
+            <ImageView
+                android:id="@+id/iconKey"
+                android:layout_width="150dp"
+                android:layout_height="100dp"
+                android:src="@drawable/chikitos"
+                android:contentDescription="Llave Sakura" />
+        </LinearLayout>
+
+        <!-- Botón Syaoran -->
+        <Button
+            android:id="@+id/btnSyaoran"
+            android:layout_width="270dp"
             android:layout_height="100dp"
-            android:src="@drawable/chikitos"
-            android:contentDescription="Llave Sakura" />
+            android:text="Cartas atrapadas por Syaoran"
+            android:backgroundTint="#C7FFC7"
+            android:textColor="#577F4C"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botón Sakura -->
+        <Button
+            android:id="@+id/btnSakura"
+            android:layout_width="270dp"
+            android:layout_height="100dp"
+            android:text="Cartas atrapadas por Sakura"
+            android:backgroundTint="#FFC7CC"
+            android:textColor="#473535" />
 
     </LinearLayout>
-
-    <!-- Botón Syaoran -->
-    <Button
-        android:id="@+id/btnSyaoran"
-        android:layout_width="270dp"
-        android:layout_height="100dp"
-        android:text="Cartas atrapadas por Syaoran"
-        android:backgroundTint="#C7FFC7"
-        android:textColor="#577F4C"
-        android:layout_marginBottom="16dp" />
-
-    <!-- Botón Sakura -->
-    <Button
-        android:id="@+id/btnSakura"
-        android:layout_width="270dp"
-        android:layout_height="100dp"
-        android:text="Cartas atrapadas por Sakura"
-        android:backgroundTint="#FFC7CC"
-        android:textColor="#473535" />
-
-</LinearLayout>
+</FrameLayout>
