@@ -11,8 +11,8 @@
     <!-- Iconos Sakura -->
     <ImageView
         android:id="@+id/logoSakura"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+        android:layout_width="380dp"
+        android:layout_height="198dp"
         android:layout_marginBottom="20dp"
         android:contentDescription="Logo Sakura"
         android:src="@drawable/icono" />
@@ -26,8 +26,8 @@
 
         <ImageView
             android:id="@+id/iconKey"
-            android:layout_width="800dp"
-            android:layout_height="80dp"
+            android:layout_width="1500dp"
+            android:layout_height="100dp"
             android:src="@drawable/chikitos"
             android:contentDescription="Llave Sakura" />
 
@@ -36,20 +36,20 @@
     <!-- Botón Syaoran -->
     <Button
         android:id="@+id/btnSyaoran"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_width="270dp"
+        android:layout_height="100dp"
         android:text="Cartas atrapadas por Syaoran"
-        android:backgroundTint="#C8E6C9"
-        android:textColor="#000000"
+        android:backgroundTint="#C7FFC7"
+        android:textColor="#577F4C"
         android:layout_marginBottom="16dp" />
 
     <!-- Botón Sakura -->
     <Button
         android:id="@+id/btnSakura"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_width="270dp"
+        android:layout_height="100dp"
         android:text="Cartas atrapadas por Sakura"
-        android:backgroundTint="#FFCDD2"
-        android:textColor="#000000" />
+        android:backgroundTint="#FFC7CC"
+        android:textColor="#473535" />
 
 </LinearLayout>
